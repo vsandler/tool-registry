@@ -10,7 +10,7 @@ AI tools are spreading faster than the rules for managing them. That causes five
 5. **Lost reasoning.** People edit templates by hand, and nobody remembers why they were built the way they were.
 
 ## Solution
-One governed catalog. Each tool is reviewed once, as a template ("review once, reuse many times"). Templates are stored clean, with no client data. Each one keeps a short record of why it was built that way. Users then make their own copy and personalize it.
+One governed catalog. Each tool is reviewed once, as a template ("review once, reuse many times"). Templates are stored clean, with no client data. Each one keeps a short record of why it was built that way. Users then make their own copy and personalize it. Tools are built by the practices closest to client needs; the firm owns the guardrails and one approval path.
 
 ## Users
 - **Builder:** creates and submits tools.
@@ -34,3 +34,6 @@ An AI pre-review plus a clear approval path will cut review time without missing
 - Separate libraries for each practice
 - Cost/ROI dashboard
 - Live hosted demo
+
+## Results
+On 36 made-up test cases, the AI pre-review caught all 19 risky submissions and passed all 17 safe ones, at about $0.0002 per review. Details in the [README](README.md).
