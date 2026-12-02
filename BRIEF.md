@@ -14,7 +14,7 @@ One governed catalog. Each tool is reviewed once, as a template ("review once, r
 
 ## Users
 - **Builder:** creates and submits tools.
-- **Practice admin:** reviews tools submitted from their practice and decides what goes in that practice's library. Approval itself comes from the specialist reviewers. Practice admins can't see other practices' unpublished tools, rule flags, AI advice or reviewer comments, so each practice's work in progress stays private (see DECISIONS.md #13).
+- **Practice admin:** a read-only viewer of their own practice's tools, including ones still in review. They don't approve tools; the Super admin and the specialist reviewers do. Practice admins can't see other practices' unpublished tools, rule flags, AI advice or reviewer comments, so each practice's work in progress stays private (see DECISIONS.md #13).
 - **Super admin:** sends submissions to the right specialists and decides whether a tool is for one practice only or the whole firm.
 - **Specialist reviewers** (compliance, marketing, technology): review their part and escalate to AI enablement (technology) when needed.
 - **Tool user:** finds approved tools and personalizes them.
@@ -31,7 +31,7 @@ An AI pre-review plus a clear approval path will cut review time without missing
 ## Out of Scope
 - Real client data or real systems
 - Real sign-in (a persona dropdown is used instead)
-- Separate libraries for each practice
+- Separate libraries for each practice (the demo uses one shared catalog with firm-wide or practice-only labels)
 - Cost/ROI dashboard
 - Live hosted demo
 
